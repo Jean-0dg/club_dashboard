@@ -9,3 +9,6 @@ def addition(a, b):
 if __name__ == "__main__":
     print(presenter())
     print("2 + 3 =", addition(2, 3))
+
+def multiplication(a, b):
+    return a * b
