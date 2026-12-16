@@ -24,4 +24,6 @@ Guidelines on how to contribute to the project.
 This project is licensed under the [License Name] - see the [LICENSE.md](LICENSE.md) file for details.
 
 ## Acknowledgments
-Mention anyone who contributed to the project or inspired you. 
+Jean Chrysostome Ouedraogo
+Wilguens Toussaint
+Miradie Moyabe
